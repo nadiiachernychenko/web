@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="uk">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>SSE AI Chat — OpenAI</title>
+  <link rel="stylesheet" href="/style.css" />
+</head>
+<body>
+  <div class="wrap">
+    <h1>SSE AI Chat <span class="badge">OpenAI</span></h1>
+
+    <form id="chat-form">
+      <input id="q" name="q" placeholder="Напишіть повідомлення…" required />
+      <button type="submit">Надіслати</button>
+    </form>
+
+    <div id="panel">
+      <section>
+        <h2>Проміжні кроки</h2>
+        <ul id="trace"></ul>
+      </section>
+
+      <section>
+        <h2>Повідомлення</h2>
+        <div id="messages"></div>
+      </section>
+    </div>
+  </div>
+
+  <script src="/app.js"></script>
+</body>
+</html>
